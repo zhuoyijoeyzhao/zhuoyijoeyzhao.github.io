@@ -15,7 +15,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <style>
-/* Homepage typography: Northwestern Purple, HKU Green, and U of T Blue. */
+/* Homepage typography: Purple, Green, and Blue. */
 .page__content {
   --home-ink: var(--site-ink, #303138);
   --home-purple: var(--site-purple, #4E2A84);
