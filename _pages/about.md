@@ -341,6 +341,7 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 - **Conference reviewer**
     - *IEEE INFOCOM 2027*
     - *IEEE GLOBECOM 2026*
+    - *IEEE ICC 2027*
 - **Teaching Assistant**:
     - *EE 307: Communication Systems*, Northwestern University, Fall 2024
 
