@@ -270,14 +270,19 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
     <div class="publication-meta">IEEE conferences &middot; <span class="publication-status">Under review</span> &middot; <a href="https://arxiv.org/pdf/2605.13012">Paper</a></div>
   </li>
   <li>
-    <div class="publication-title"><span class="publication-id">[M2]</span> Scheduling Policies for Age Minimization in Wireless Networks with Mixed Update Sizes</div>
-    <div class="publication-authors"><strong>Z. Zhao</strong>, V. Tripathi, I. Kadota</div>
-    <div class="publication-meta"><span class="publication-venue">IEEE/ACM Transactions on Networking</span> &middot; <span class="publication-status">Major revision</span></div>
-  </li>
-  <li>
     <div class="publication-title"><span class="publication-id">[M1]</span> Minimizing Age of Information Without Knowing the Age of Information</div>
     <div class="publication-authors"><strong>Z. Zhao</strong>, I. Kadota</div>
     <div class="publication-meta">IEEE journals &middot; <span class="publication-status">Under review</span></div>
+  </li>
+</ul>
+
+<h3 id="journal-papers" class="publication-group">Journal Papers</h3>
+
+<ul class="publication-list">
+  <li>
+    <div class="publication-title"><span class="publication-id">[J1]</span> Scheduling Policies for Age Minimization in Wireless Networks with Mixed Update Sizes</div>
+    <div class="publication-authors"><strong>Z. Zhao</strong>, V. Tripathi, I. Kadota</div>
+    <div class="publication-meta"><span class="publication-venue">IEEE/ACM Transactions on Networking</span> &middot; <span class="publication-status">Accepted, Nov. 2026</span></div>
   </li>
 </ul>
 
@@ -308,15 +313,20 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 
 <h2 id="news"><span class="section-icon" aria-hidden="true">📌</span>News</h2>
 
+- *Nov. 2026*: One first-author paper, “Scheduling Policies for Age Minimization in Wireless Networks with Mixed Update Sizes,” was accepted for publication in **IEEE/ACM Transactions on Networking (ToN)**.
+- *Sept. 2026*: Our paper “[Analysis and Optimization of Age of Information in Large-Scale Random Access Networks](https://arxiv.org/pdf/2610.27612)” was accepted for presentation at the **2026 Allerton Conference**.
 - *May. 2026*: After more than a year of waiting for my visa, I decided to join The University of Hong Kong to pursue my Ph.D. Despite the difficult circumstances, I truly enjoyed my research experience this year. Many thanks to my advisor, **[Prof. Ben Liang](http://www.comm.utoronto.ca/~liang)**, for his support throughout this journey; it has been a great honor to work with him.
 - *Aug. 2025*: Admitted to the Ph.D. program at the University of Toronto with the Edward S. Rogers Sr. Graduate Scholarship, but was unable to enroll due to visa delays. :(
 
 <img src="/images/withIgor_May2025.jpg"
-      alt="With Prof. Igor Kadota"
-      style="float: right; width: 250px; height: auto; margin: 0 0 12px 24px; border-radius: 8px;">
+     alt="With Prof. Igor Kadota"
+     style="float: right; width: 250px; height: auto; margin: 0 0 12px 24px; border-radius: 8px;">
+
 - *May. 2025*: Awarded the **Best Electrical Engineering MS Thesis Award** for my Thesis entitled “Optimizing Age of Information in Real-World Network”. Sincere gratitude to my advisor, **[Prof. Igor Kadota](https://sites.northwestern.edu/kadota/)**.
 - *May. 2025*: Just presented the paper entitled “Optimizing Age of Information without Knowing the Age of Information” in **IEEE INFOCOM 2025** and enjoyed a wonderful trip. The [Open Source Code](https://github.com/Net-X-Research-Group/AoI_Estimator/tree/main) for this work could be found here.
+
 <div style="clear: both;"></div>
+
 - *Mar. 2025*: Our paper entitled “Optimizing Age of Information in Networks with Large and Small Updates” has been accepted by **WiOPT 2025**. See you in Linköping!
 - *Dec. 2024*: Our paper entitled “Optimizing Age of Information without Knowing the Age of Information” has been accepted by **IEEE INFOCOM 2025**. See you in London!
 
