@@ -280,9 +280,16 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 
 <ul class="publication-list">
   <li>
-    <div class="publication-title"><span class="publication-id">[J1]</span> Scheduling Policies for Age Minimization in Wireless Networks with Mixed Update Sizes</div>
+    <div class="publication-title">
+      <span class="publication-id">[J1]</span>
+      <a href="/assets/ton-2026-mixed-update-sizes.pdf">Scheduling Policies for Age Minimization in Wireless Networks with Mixed Update Sizes</a>
+    </div>
     <div class="publication-authors"><strong>Z. Zhao</strong>, V. Tripathi, I. Kadota</div>
-    <div class="publication-meta"><span class="publication-venue">IEEE/ACM Transactions on Networking</span> &middot; <span class="publication-status">To appear.</span></div>
+    <div class="publication-meta">
+      <span class="publication-venue">IEEE/ACM Transactions on Networking</span>
+      &middot; <span class="publication-status">To appear.</span>
+      &middot; <a href="/assets/ton-2026-mixed-update-sizes.pdf">Paper</a>
+    </div>
   </li>
 </ul>
 
