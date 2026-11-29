@@ -327,8 +327,8 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 
 <div style="clear: both;"></div>
 
-- *Mar. 2025*: Our paper entitled “Optimizing Age of Information in Networks with Large and Small Updates” has been accepted by **WiOPT 2025**. See you in Linköping!
-- *Dec. 2024*: Our paper entitled “Optimizing Age of Information without Knowing the Age of Information” has been accepted by **IEEE INFOCOM 2025**. See you in London!
+- *Mar. 2025*: One first-author paper, “Optimizing Age of Information in Networks with Large and Small Updates” has been accepted by **WiOPT 2025**. See you in Linköping!
+- *Dec. 2024*: One first-author paper, “Optimizing Age of Information without Knowing the Age of Information” has been accepted by **IEEE INFOCOM 2025**. See you in London!
 
 <h2 id="services"><span class="section-icon" aria-hidden="true">🤝</span>Services</h2>
 
