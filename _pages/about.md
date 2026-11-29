@@ -255,17 +255,17 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 
 <ul class="publication-list">
   <li>
-    <div class="publication-title"><span class="publication-id">[M5]</span> <a href="https://arxiv.org/pdf/2607.20967">Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning</a></div>
+    <div class="publication-title"><span class="publication-id">[M4]</span> <a href="https://arxiv.org/pdf/2607.20967">Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning</a></div>
     <div class="publication-authors">Y. Ma, <strong>Z. Zhao</strong>, Z. Fang, H. An, X. Chen, Y. Fang</div>
     <div class="publication-meta">IEEE journals &middot; <span class="publication-status">Under review</span> &middot; <a href="https://arxiv.org/pdf/2607.20967">Paper</a></div>
   </li>
   <li>
-    <div class="publication-title"><span class="publication-id">[M4]</span> <a href="https://arxiv.org/pdf/2607.23987">Adaptive Data Admission and Retention for Streaming Federated Learning</a></div>
+    <div class="publication-title"><span class="publication-id">[M3]</span> <a href="https://arxiv.org/pdf/2607.23987">Adaptive Data Admission and Retention for Streaming Federated Learning</a></div>
     <div class="publication-authors"><strong>Z. Zhao</strong>, B. Liang</div>
     <div class="publication-meta">ACM conferences &middot; <span class="publication-status">Under review</span> &middot; <a href="https://arxiv.org/pdf/2607.23987">Paper</a></div>
   </li>
   <li>
-    <div class="publication-title"><span class="publication-id">[M3]</span> <a href="https://arxiv.org/pdf/2605.13012">Toward Practical Age-of-Information Scheduling in 5G Cellular</a></div>
+    <div class="publication-title"><span class="publication-id">[M2]</span> <a href="https://arxiv.org/pdf/2605.13012">Toward Practical Age-of-Information Scheduling in 5G Cellular</a></div>
     <div class="publication-authors"><strong>Z. Zhao</strong>, I. Kadota</div>
     <div class="publication-meta">IEEE conferences &middot; <span class="publication-status">Under review</span> &middot; <a href="https://arxiv.org/pdf/2605.13012">Paper</a></div>
   </li>
