@@ -287,8 +287,8 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
     <div class="publication-authors"><strong>Z. Zhao</strong>, V. Tripathi, I. Kadota</div>
     <div class="publication-meta">
       <span class="publication-venue">IEEE/ACM Transactions on Networking</span>
-      &middot; <span class="publication-status">To appear.</span>
-      &middot; <a href="/assets/ton-2026-mixed-update-sizes.pdf">Paper</a>
+      &middot; <span class="publication-status">Early access.</span>
+      &middot; <a href="/assets/ton-2026-mixed-update-sizes.pdf">Technical report</a>
     </div>
   </li>
 </ul>
@@ -321,7 +321,7 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 <h2 id="news"><span class="section-icon" aria-hidden="true">📌</span>News</h2>
 
 - *Nov. 2026*: One first-author paper, “Scheduling Policies for Age Minimization in Wireless Networks with Mixed Update Sizes,” was accepted for publication in **IEEE/ACM Transactions on Networking (ToN)**.
-- *Sept. 2026*: Our paper “[Analysis and Optimization of Age of Information in Large-Scale Random Access Networks](https://arxiv.org/pdf/2610.27612)” was accepted for presentation at the **2026 Allerton Conference**.
+- *Sept. 2026*: Our paper “Analysis and Optimization of Age of Information in Large-Scale Random Access Networks” was accepted for presentation at the **2026 Allerton Conference**.
 - *May. 2026*: After more than a year of waiting for my visa, I decided to join The University of Hong Kong to pursue my Ph.D. Despite the difficult circumstances, I truly enjoyed my research experience this year. Many thanks to my advisor, **[Prof. Ben Liang](http://www.comm.utoronto.ca/~liang)**, for his support throughout this journey; it has been a great honor to work with him.
 - *Aug. 2025*: Admitted to the Ph.D. program at the University of Toronto with the Edward S. Rogers Sr. Graduate Scholarship, but was unable to enroll due to visa delays. :(
 
