@@ -251,9 +251,11 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 
 <h2 id="publications"><span class="section-icon" aria-hidden="true">📚</span>Publications</h2>
 
+
 <h3 id="manuscripts-under-review" class="publication-group">Manuscripts Under Review</h3>
 
 <ul class="publication-list">
+<li><div class="publication-title"><span class="publication-id">[M5]</span> <a href="https://arxiv.org/pdf/2612.27874">Online Model Splitting and Layer Migration for Split Federated Learning in Wireless Networks</a></div><div class="publication-authors"><strong>Z. Zhao</strong>, Y. Ma, T. Li, X. Chen</div><div class="publication-meta">IEEE journals &middot; <span class="publication-status">Under review</span> &middot; <a href="https://arxiv.org/pdf/2612.27874">Paper</a></div></li>
   <li>
     <div class="publication-title"><span class="publication-id">[M4]</span> <a href="https://arxiv.org/pdf/2607.20967">Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning</a></div>
     <div class="publication-authors">Y. Ma, <strong>Z. Zhao</strong>, Z. Fang, H. An, X. Chen, Y. Fang</div>
