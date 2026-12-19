@@ -239,7 +239,7 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
 
 <h2 id="education"><span class="section-icon" aria-hidden="true">🎓</span>Education</h2>
 
-- *2026 - present*, University of Hong Kong, Ph.D in Electrical and Computer Engineering.
+- *2026 - present*, The University of Hong Kong, Ph.D in Electrical and Computer Engineering.
 
 - *2023 - 2025*, Northwestern University, Master of Science in Electrical Engineering (Thesis-track). *Thesis:* *Optimizing Age-of-Information in Real-World Networks*.
 
@@ -289,7 +289,6 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
     <div class="publication-authors"><strong>Z. Zhao</strong>, V. Tripathi, I. Kadota</div>
     <div class="publication-meta">
       <span class="publication-venue">IEEE/ACM Transactions on Networking</span>
-      &middot; <span class="publication-status">Early access.</span>
       &middot; <a href="/assets/ton-2026-mixed-update-sizes.pdf">Technical report</a>
     </div>
   </li>
@@ -304,9 +303,9 @@ I am (always) actively seeking collaboration opportunities. If you are intereste
     <div class="publication-meta"><span class="publication-venue">IEEE Allerton Conference 2026</span> &middot; <a href="https://arxiv.org/pdf/2610.27612">Paper</a></div>
   </li>
   <li>
-    <div class="publication-title"><span class="publication-id">[C3]</span> <a href="https://arxiv.org/pdf/2503.23658">Optimizing Age of Information in Networks with Large and Small Updates</a></div>
+    <div class="publication-title"><span class="publication-id">[C3]</span> <a href="https://arxiv.org/pdf/2503.23658v2">Optimizing Age of Information in Networks with Large and Small Updates</a></div>
     <div class="publication-authors"><strong>Z. Zhao</strong>, V. Tripathi, I. Kadota</div>
-    <div class="publication-meta"><span class="publication-venue">WiOpt 2025</span> &middot; Invited paper &middot; <a href="https://arxiv.org/pdf/2503.23658">Paper</a></div>
+    <div class="publication-meta"><span class="publication-venue">WiOpt 2025</span> &middot; Invited paper &middot; <a href="https://arxiv.org/pdf/2503.23658v2">Paper</a></div>
   </li>
   <li>
     <div class="publication-title"><span class="publication-id">[C2]</span> <a href="https://arxiv.org/pdf/2501.06688">Optimizing Age of Information Without Knowing the Age of Information</a></div>
